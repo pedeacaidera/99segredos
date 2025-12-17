@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>99 Segredos do Instagram</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<main class="container link-bio">
+  <header class="top">
+    <h1 id="logo">99 Segredos do Instagram</h1>
+    <button id="toggleTheme">🌙</button>
+  </header>
+  <button id="btnSegredo">Abrir um Segredo</button>
+  <p id="contador" class="contador hidden"></p>
+  <div id="loading" class="loading hidden">
+    Abrindo um Segredo...
+  </div>
+  <section id="segredo" class="hidden">
+    <h2 id="titulo"></h2>
+    <p id="bio"></p>
+    <div class="actions">
+      <button id="copy">Copiar</button>
+      <button id="story">Modo Story</button>
+    </div>
+  </section>
+  <section id="historicoBox" class="hidden">
+    <div class="historico-top">
+      <h3>Seus Segredos</h3>
+      <button id="reset">Resetar Memória</button>
+    </div>
+    <ul id="historico"></ul>
+  </section>
+</main>
+<script src="segredos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
